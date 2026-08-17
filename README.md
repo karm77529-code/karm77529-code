@@ -18,7 +18,7 @@
 * **Researching protocol behavior, edge-case vulnerabilities, and security flaws in decentralized systems.**
 
 ---
-*Open for engagement.*
+
 
 Name: karm
 
